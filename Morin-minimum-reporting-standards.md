@@ -1,3 +1,5 @@
+# Background
+
 In [Minimal information for reporting a genomics experiment](pubmed.ncbi.nlm.nih.gov/36219881/), [Kostiantyn Dreval](https://pubmed.ncbi.nlm.nih.gov/?term=Dreval+K&cauthor_id=36219881) from the lab of [Ryan Morin](https://pubmed.ncbi.nlm.nih.gov/?term=Morin+RD&cauthor_id=36219881), set out a collection of statistics that should be reported for every genomics experiment.
 
 The metrics can be found in the table below:
@@ -29,3 +31,20 @@ The metrics can be found in the table below:
 
 **Table 1:** Minimum reporting information for NGS experiments. Adapted from [Dreval et al.](pubmed.ncbi.nlm.nih.gov/36219881/)
 
+# Collecting reporting statistics
+
+[Okosun Lab alignment pipelines]() implement both samtools stat and picard CollectHSMetrics. The VariantHelpers packages contains a few functions to collect all the relevant data together into a single dataframe and/or plot.
+
+```
+metrics <- get_min_reporting_stats(
+    ## Path to QC folder
+    path = "QC/", 
+    ## Pattern for final bam statistics
+    ## Used to exclude stats generated from earlier steps (e.g. raw bam in UMI pipeline)
+    pattern = ".con.txt"
+    )
+## Plot the metrics
+plot_min_metrics(metrics)
+## Split tumour and germline
+plot_min_metrics(metrics, tumourPattern = "FFPE")
+```
