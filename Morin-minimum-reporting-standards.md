@@ -35,7 +35,7 @@ The metrics can be found in the table below:
 
 [Okosun Lab alignment pipelines]() implement both samtools stat and picard CollectHSMetrics. The VariantHelpers packages contains a few functions to collect all the relevant data together into a single dataframe and/or plot.
 
-```
+```r
 metrics <- get_min_reporting_stats(
     ## Path to QC folder
     path = "QC/", 
