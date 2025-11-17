@@ -15,7 +15,7 @@ The metrics can be found in the table below:
 | Genomic reference URL | Analysis metadata | | URL | Link to human genome sequence. URL GATK resources bundle |
 | Average insert size | Quality metric | samtools stat | Integer | Average insert size|
 | Average read length | Quality metric | samtools stat | Integer | Average read length|
-| MeanCorrectedCoverage | Quality metric | | Float | Mean coverage of whole genome or targeted regions, correcting for overlapping regions of reads, collected from Picard |
+| MeanCorrectedCoverage | Quality metric | picard CollectHsMetrics | Float | Mean coverage of targeted regions, correcting for overlapping regions |
 | Pairs on diff chromosome | Quality metric | Integer | samtools stat | Pairs on different chromosomes collected from samtools|
 | Total reads | Quality metric | samtools stat | Integer | Total number of reads per sample|
 | Total uniquely mapped | Quality metric | samtools stat | Integer | Number of reads that map to genome|
