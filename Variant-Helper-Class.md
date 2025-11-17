@@ -2,14 +2,16 @@
 
 ## Contents
 
+1. [Slots](#Slots)
+
 ## Slots
 
 Slot | Type | Purpose | Notes
 --- | --- | --- | ---
-Callers | list | | 
-Samples | vector | | 
-Consensus | dataframe | | 
+Callers | list | stores a dataframe of variant calls from each caller | 
+Samples | vector | vector of sample names | 
+Consensus | dataframe | stores a dataframe of [consensus variant calls]() | 
 CallIDs | vector | | 
-meta.data | dataframe | | 
-misc | list | | 
+meta.data | dataframe | meta data for the samples | 
+misc | list | no set use | 
 info | list | | 
