@@ -12,7 +12,7 @@ The metrics can be found in the table below:
 | Target capture regions URL | Assay metadata | | URL | Link to a BED format file that specifies the regions targeted for sequencing (when applicable) |
 | Aligner | Analysis metadata | | String | Generic name for the workflow/software used to generate alignments (eg, bwa-mem, minimap2) |
 | Genomic reference | Analysis metadata | | String | Exact version of the human genome reference used in the alignment of reads GRCh38 |
-| Genomic reference URL | Analysis metadata | | URL | Link to human genome sequence. URL GATK resources bundle |
+| Genomic reference URL | Analysis metadata | | URL | Link to human genome sequence |
 | Average insert size | Quality metric | samtools stat | Integer | Average insert size|
 | Average read length | Quality metric | samtools stat | Integer | Average read length|
 | MeanCorrectedCoverage | Quality metric | picard CollectHsMetrics | Float | Mean coverage of targeted regions, correcting for overlapping regions |
