@@ -1,4 +1,4 @@
-In [Minimal information for reporting a genomics experiment](pubmed.ncbi.nlm.nih.gov/36219881/) [Kostiantyn Dreval](https://pubmed.ncbi.nlm.nih.gov/?term=Dreval+K&cauthor_id=36219881) from the lab of [Ryan Morin](https://pubmed.ncbi.nlm.nih.gov/?term=Morin+RD&cauthor_id=36219881) set out a collection of statistics that should be reported for every genomics experiment.
+In [Minimal information for reporting a genomics experiment](pubmed.ncbi.nlm.nih.gov/36219881/), [Kostiantyn Dreval](https://pubmed.ncbi.nlm.nih.gov/?term=Dreval+K&cauthor_id=36219881) from the lab of [Ryan Morin](https://pubmed.ncbi.nlm.nih.gov/?term=Morin+RD&cauthor_id=36219881), set out a collection of statistics that should be reported for every genomics experiment.
 
 The metrics can be found in the table below:
 
@@ -22,9 +22,9 @@ The metrics can be found in the table below:
 | Total unmapped reads | Quality metric | samtools stat | Number of reads that did not map to genome. Integer |
 | Proportion reads duplicated | Quality metric | samtools stat | Proportion of duplicated reads collected from samtools. Number |
 | Proportion reads mapped | Quality metric | samtools stat | Proportion of mapped reads collected from samtools. Number |
-| Proportion targets no coverage | Quality metric | picard CollectHsMetrics | Proportion of targets that did not reach 1× coverage over any base. Number∗ Picard. |
-| Proportion coverage 10× | Quality metric | picard CollectHsMetrics | Targeted bases that achieves 10× or greater coverage. |
-| Proportion coverage 30× | Quality metric | picard CollectHsMetrics | Targeted bases that achieves 30× or greater coverage Picard. |
-| Proportion coverage 100× | Quality metric | picard CollectHsMetrics | Targeted bases that achieves 100× or greater coverage∗ Picard.  |
+| Proportion targets no coverage | Quality metric | picard CollectHsMetrics | Proportion of targets that did not reach 1× coverage over any base. Number|
+| Proportion coverage 10× | Quality metric | picard CollectHsMetrics | Targeted bases that achieves 10× or greater coverage. Number |
+| Proportion coverage 30× | Quality metric | picard CollectHsMetrics | Targeted bases that achieves 30× or greater coverage. Number |
+| Proportion coverage 100× | Quality metric | picard CollectHsMetrics | Targeted bases that achieves 100× or greater coverage. Number |
 **Table 1:** Minimum reporting information for NGS experiments. Adapted from [Dreval et al.](pubmed.ncbi.nlm.nih.gov/36219881/)
 
