@@ -16,7 +16,7 @@ The metrics can be found in the table below:
 | Average insert size | Quality metric | samtools stat | Integer | Average insert size|
 | Average read length | Quality metric | samtools stat | Integer | Average read length|
 | MeanCorrectedCoverage | Quality metric | picard CollectHsMetrics | Float | Mean coverage of targeted regions, correcting for overlapping regions |
-| Pairs on diff chromosome | Quality metric | Integer | samtools stat | Pairs on different chromosomes collected from samtools|
+| Pairs on diff chromosome | Quality metric | samtools stat | Integer | Pairs on different chromosomes collected from samtools|
 | Total reads | Quality metric | samtools stat | Integer | Total number of reads per sample|
 | Total uniquely mapped | Quality metric | samtools stat | Integer | Number of reads that map to genome|
 | Total unmapped reads | Quality metric | samtools stat | Integer | Number of reads that did not map to genome|
