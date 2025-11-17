@@ -34,3 +34,11 @@ vcfs <- process_VCFs(vector_of_vcfs, tumourPattern = "tumour", normalPattern = "
 ## All the VCF files in a folder
 vcfs <- process_folder("path/to/folder/", tumourPattern = "tumour", normalPattern = "normal")
 ```
+
+You won't always have matched normal samples for your analysis. 
+
+When reading VCF files which don't contain matched germline you can add the following options:
+
+```
+vcfs <- process_folder("path/to/folder/", tumourPattern = "tumour", tumourOnly = TRUE)
+```
