@@ -1,19 +1,6 @@
-# Variant Helpers
-
 A packages to assist in the analysis of variant calls from the [Okosun Lab variant calling pipelines](https://github.com/OkosunLab/SnakemakePipelines/).
 
-## Contents
-
-1. [Introduction](#introduction)
-2. [Quickstart](#quickstart)
-    1. [Installation](#installation)
-    2. [Process VCF files](#process-vcf-files)
-3. [Overview](#overview)
-    1. [VCF loading and processing](#vcf-loading-and-processing)
-    2. [Filtering](#filtering)
-    3. [Consensus calling](#Consensus-calling)
-
-## Introduction
+# Introduction
 
 An r package containing some functions to assist in the analysis of variant call data.
 
@@ -28,9 +15,9 @@ Error in base::suppressWarnings(base::try("_", silent = TRUE))
 
 if you get this try turning of R diagnostics - this seems to be an issue with this: https://github.com/rstudio/rstudio/issues/14713
 
-## Quickstart
+# Quickstart
 
-### Installation
+## Installation
 
 To install the package you can use the following:
 
@@ -45,7 +32,7 @@ remotes::install_github("OkosunLab/VariantHelpers",
                             auth_token = "ghg_yourkeygoeshere")
 ```
 
-### Process VCF files
+## Process VCF files
 
 Run the full variant processing pipeline
 
@@ -59,7 +46,7 @@ vcfs <- process_VCFs(vector_of_vcfs, tumourPattern = "tumour", normalPattern = "
 vcfs <- process_folder("path/to/folder/", tumourPattern = "tumour", normalPattern = "normal")
 ```
 
-#### VariantHelpers class
+### VariantHelpers class
 
 The variant helpers class can contain the data from several different variant callers and the package contains several functions for use with this class.
 
@@ -71,11 +58,11 @@ VCF <- variant_helper_from_folder_paths(paths = Paths, tumourPattern = "tumour",
 
 Not all paired variant callers will name the normal file NORMAL, some use the file name. So the normalPattern option can be provided to find the normal column using the pattern and change the name to NORMAL this will mean the columns will be lined up if you bind several together (default for process_VCFs and process_folder)
 
-## Overview
+# Overview
 
 This package has a bunch of functions to help speed up analysis.
 
-### VCF loading and processing
+## VCF loading and processing
 
 The basic processing pipeline will run the following steps:
 
@@ -90,7 +77,7 @@ VCF <- split_format(VCF, ...)
 VCF <- process_counts(file, VCF, ...)
 ```
 
-### Filtering
+## Filtering
 
 The resulting VCF files are just standard dataframes so you can filter them like normal. You can however use the filter_vars function to quickly apply some standard filters.
 
@@ -115,7 +102,7 @@ vaf | 0 | Tumour allele frequency
 depth | 1 | minimum depth of coverage at position
 alt.depth | 1 | minimum number of reads for the alternative allele
 
-#### Filter preview
+### Filter preview
 
 You can plot some summaries of variant filtering using the argument plotStats = TRUE, you can also return the plot objects or the underliying stats using returnPlots = TRUE or returnStats = TRUE
 
@@ -125,7 +112,7 @@ plots <- filter_vars(VCF, returnPlots = TRUE)
 stats <- filter_vars(VCF, returnStats = TRUE)
 ```
 
-### Per caller plots
+## Per caller plots
 
 Prior to generating consensus calls you can take a look at the data across the callers.
 
@@ -145,11 +132,11 @@ stats_by_caller(TIER, category = Patient, Stat = AF)
 
 This can let you check for caller specific issues with your variant calling.
 
-### Consensus calling
+## Consensus calling
 
 When using multiple variant callers you can take the consensus of the calls from the different callers to filter out potential false calls.
 
-#### Upset plots
+### Upset plots
 
 Upset plots are a better way of comparing the overlap of multiple groups than Venn Diagrams. Venn Diagrams essentially stop being at all informative when you reach 5 + groups and are already pretty hard to quickly understand with 4 groups.
 
@@ -169,7 +156,7 @@ upset_by_caller(object = VCF,
                 colours = sample_cols)
 ```
 
-#### Creating a consensus list of variants
+### Creating a consensus list of variants
 
 Looking at the upset plot will give you a decent idea of how many callers to accept.
 
