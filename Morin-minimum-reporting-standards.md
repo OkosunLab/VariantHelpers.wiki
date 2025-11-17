@@ -3,7 +3,7 @@ In [Minimal information for reporting a genomics experiment](pubmed.ncbi.nlm.nih
 The metrics can be found in the table below:
 
 | Metric | Info | Tool | Type | Notes |
-|---|---|---|------------------|
+|---|---|---|---|------------------|
 | Unique sample identifier | Sample metadata | | String | The unique identifier for the sample |
 | Component | Sample metadata | | String | Category of sample type referring to experimental design (eg, tumor, normal, cell-free) |
 | Tissue preservation | Sample metadata | | String | Category of preservation method for tissue/sample (eg, frozen, FFPE) |
