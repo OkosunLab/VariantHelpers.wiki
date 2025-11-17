@@ -26,12 +26,11 @@ info | list | |
 There are several functions that can automate the creation of this class from the raw calls
 
 ```r
-## Load file skipping the ## comment lines
-VCF <- read_VCF(file)
-## Split VEP annotations
-VCF <- split_vep(VCF)
-## Split the tumour column and name using the format column
-VCF <- split_format(VCF, ...)
-## Get standardised columns for Depth, RDP, ADP, AF, RDF, RDR, ADF, ADR
-VCF <- process_counts(file, VCF, ...)
+library(VariantHelpers)
+## single file
+vcf <- process_vcf("path/to/file.vcf", tumourPattern = "tumour", normalPattern = "normal")
+## list of files
+vcfs <- process_VCFs(vector_of_vcfs, tumourPattern = "tumour", normalPattern = "normal")
+## All the VCF files in a folder
+vcfs <- process_folder("path/to/folder/", tumourPattern = "tumour", normalPattern = "normal")
 ```
