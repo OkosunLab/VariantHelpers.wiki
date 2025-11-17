@@ -1,8 +1,3 @@
-# Contents
-
-1. [Class construction](#class-construction)
-1. [Slots](#Slots)
-
 # Class construction
 
 Storing variant calls from multiple different variant callers can lead to multiple object needing to be managed, so I built a single class object to hold them all instead!
