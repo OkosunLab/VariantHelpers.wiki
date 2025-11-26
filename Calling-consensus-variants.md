@@ -2,11 +2,11 @@
 
 When using multiple variant callers you can take the consensus of the calls from the different callers to filter out potential false calls.
 
-[https://github.com/OkosunLab/SnakemakePipelines](The Okosunlab somatic variant calling pipelines) all have more than one variant caller avaliable to use.
+[The Okosunlab somatic variant calling pipelines](https://github.com/OkosunLab/SnakemakePipelines) all have more than one variant caller avaliable to use.
 
 # Upset plots
 
-First we want to check the overlap of the variant callers. For this there is a function that will let you generate an (upset plot)[https://en.wikipedia.org/wiki/UpSet_plot] coloured by your metadata column of choice.
+First we want to check the overlap of the variant callers. For this there is a function that will let you generate an [upset plot](https://en.wikipedia.org/wiki/UpSet_plot) coloured by your metadata column of choice.
 
 Upset plots are a better way of comparing the overlap of multiple groups than Venn Diagrams. Venn Diagrams essentially stop being at all informative when you reach 5 + groups and are already pretty hard to quickly understand with 4 groups.
 
