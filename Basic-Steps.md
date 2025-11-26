@@ -44,7 +44,7 @@ stats_by_caller(TIER, category = Patient, Stat = DP)
 
 This can let you check for caller specific issues with your variant calling.
 
-# Consensus
+[# Consensus](https://github.com/OkosunLab/VariantHelpers/wiki/Calling-consensus-variants)
 
 ```r
 upset_by_caller(object = VCF, 
