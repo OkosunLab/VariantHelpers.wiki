@@ -2,7 +2,7 @@
 
 When using multiple variant callers you can take the consensus of the calls from the different callers to filter out potential false calls.
 
-(The Okosunlab somatic variant calling pipelines)[https://github.com/OkosunLab/SnakemakePipelines] all have more than one variant caller avaliable to use.
+[https://github.com/OkosunLab/SnakemakePipelines](The Okosunlab somatic variant calling pipelines) all have more than one variant caller avaliable to use.
 
 # Upset plots
 
