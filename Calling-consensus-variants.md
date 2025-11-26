@@ -26,13 +26,16 @@ upset_by_caller(object = VCF,
                 colours = sample_cols)
 ```
 
-### Creating a consensus list of variants
+# Creating a consensus list of variants
 
 Looking at the upset plot will give you a decent idea of how many callers to accept.
 
-If you want to be really strict you can take only variants called by ALL of the callers you have used, or you could be very lax and use variants called by all tools. 
+If you want to be really strict you can take only variants called by ALL of the callers you have used, or you could be very lax and use variants called by any of your tools. 
 
 ```r
 ## Add the consensus calls to the consensus slot
+## use all calls no matter how many callers picked them up
 VCF <- add_consensus(VCF, min_caller = 1)
+## use only calls found by 3 or more callers
+VCF <- add_consensus(VCF, min_caller = 3)
 ```
