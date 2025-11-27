@@ -1,5 +1,7 @@
 # Installation
 
+At least on OnDemand github often complains about too many connection attempts. By using a ghg key you can circumvent this.
+
 ```r
 remotes::install_github("OkosunLab/VariantHelpers",
                             auth_token = "ghg_yourkeygoeshere")
