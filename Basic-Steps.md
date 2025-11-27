@@ -5,6 +5,20 @@ remotes::install_github("OkosunLab/VariantHelpers",
                             auth_token = "ghg_yourkeygoeshere")
 ```
 
+# [Minimum reporting statistics](https://github.com/OkosunLab/VariantHelpers/wiki/Morin-minimum-reporting-standards)
+
+```r
+metrics <- get_min_reporting_stats(
+    ## Path to QC folder
+    path = "QC/", 
+    ## Pattern for final bam statistics
+    ## Used to exclude stats generated from earlier steps (e.g. raw bam in UMI pipeline)
+    pattern = ".con.txt"
+    )
+## Plot the metrics
+plot_min_metrics(metrics)
+```
+
 # Process VCF files
 
 ```r
