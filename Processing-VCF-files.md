@@ -3,6 +3,6 @@
 Caller |  notes
 ---| --- 
 Mutect2 |
-Strelka 2 | 
-Varscan 2 |
+Strelka2 | 
+Varscan2 |
 Vardict | 
