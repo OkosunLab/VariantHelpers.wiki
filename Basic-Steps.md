@@ -9,12 +9,13 @@ remotes::install_github("OkosunLab/VariantHelpers",
 
 # [Minimum reporting statistics](https://github.com/OkosunLab/VariantHelpers/wiki/Morin-minimum-reporting-standards)
 
+Plot sequencing metrics.
+
 ```r
 metrics <- get_min_reporting_stats(
     ## Path to QC folder
     path = "QC/", 
     ## Pattern for final bam statistics
-    ## Used to exclude stats generated from earlier steps (e.g. raw bam in UMI pipeline)
     pattern = ".con.txt"
     )
 ## Plot the metrics
