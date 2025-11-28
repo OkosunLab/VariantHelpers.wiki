@@ -26,7 +26,7 @@ metrics <- get_min_reporting_stats(
 plot_min_metrics(metrics)
 ```
 
-# Process VCF files
+# [Process VCF files](https://github.com/OkosunLab/VariantHelpers/wiki/Processing-VCF-files)
 
 VCF files need to be cleaned up a little prior to being usable in R. Each variant caller will produce slightly different output so we have a suite of tools to help standardise them.
 
