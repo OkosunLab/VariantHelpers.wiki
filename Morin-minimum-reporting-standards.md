@@ -1,6 +1,6 @@
 # Background
 
-In [Minimal information for reporting a genomics experiment](pubmed.ncbi.nlm.nih.gov/36219881/), [Kostiantyn Dreval](https://pubmed.ncbi.nlm.nih.gov/?term=Dreval+K&cauthor_id=36219881) from the lab of [Ryan Morin](https://pubmed.ncbi.nlm.nih.gov/?term=Morin+RD&cauthor_id=36219881), set out a collection of statistics that should be reported for every genomics experiment.
+In [Minimal information for reporting a genomics experiment](https://pubmed.ncbi.nlm.nih.gov/36219881/), [Kostiantyn Dreval](https://pubmed.ncbi.nlm.nih.gov/?term=Dreval+K&cauthor_id=36219881) from the lab of [Ryan Morin](https://pubmed.ncbi.nlm.nih.gov/?term=Morin+RD&cauthor_id=36219881), set out a collection of statistics that should be reported for every genomics experiment.
 
 The metrics can be found in the table below:
 
