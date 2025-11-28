@@ -1,5 +1,9 @@
 # Installation
 
+```r
+remotes::install_github("OkosunLab/VariantHelpers")
+```
+
 At least on OnDemand github often complains about too many connection attempts. By using a ghg key you can circumvent this.
 
 ```r
@@ -9,7 +13,7 @@ remotes::install_github("OkosunLab/VariantHelpers",
 
 # [Minimum reporting statistics](https://github.com/OkosunLab/VariantHelpers/wiki/Morin-minimum-reporting-standards)
 
-Plot sequencing metrics.
+Extract and plot sequencing metrics as described in [Dreval et al. 2021](https://pubmed.ncbi.nlm.nih.gov/36219881/).
 
 ```r
 metrics <- get_min_reporting_stats(
@@ -24,6 +28,10 @@ plot_min_metrics(metrics)
 
 # Process VCF files
 
+VCF files need to be cleaned up a little prior to being usable in R. Each variant caller will produce slightly different output so we have a suite of tools to help standardise them.
+
+The below will take a list of folders containing VCF files and process them into a VariantHelpers object. The names of the list items will be used to identify calls.
+
 ```r
 ## Take a vector of different folders and load variants into the variant helper class
 Paths <- list("Mutect2" = "path/to/Mutect2/", "Vardict" = "path/to/Vardict/")
@@ -31,6 +39,8 @@ VCF <- variant_helper_from_folder_paths(paths = Paths, tumourPattern = "tumour",
 ```
 
 ## Tumour only calling
+
+If samples are from tumour only sequencing add tumourOnly = TRUE
 
 ```r
 VCF <- variant_helper_from_folder_paths(paths = Paths, tumourOnly = TRUE)
